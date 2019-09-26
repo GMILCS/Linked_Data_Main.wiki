@@ -1,3 +1,5 @@
+# Currently only 13 digit ISBNs can be used
+
 To create an ISBN list with single entries for multiple formats the code must break out the titles with the ISBNs in brackets underneath such as...
 `{
     "label": "Infection",
