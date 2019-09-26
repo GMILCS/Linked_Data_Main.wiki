@@ -45,7 +45,7 @@ To create an ISBN list with single entries for multiple formats the code must br
 
 Here's a picture that might be clearer.
 
-
+![](https://github.com/GMILCS/Linked_Data_Main/blob/master/RollUpObject.png)
 
 The result will show individual covers with format options in the middle such as http://collections.library.link/services/lister/?domain=http://link.manchesterlibrary.org/&list=https://raw.githubusercontent.com/GMILCS/MCL/master/Oct2019_Infection.json&display=carousel
 
