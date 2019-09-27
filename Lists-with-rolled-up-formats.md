@@ -1,7 +1,8 @@
 # Currently only 13 digit ISBNs can be used
 
-To create an ISBN list with single entries for multiple formats the code must break out the titles with the ISBNs in brackets underneath such as...
-```{
+To create an ISBN list with single entries for multiple formats the code must break out the titles with the ISBNs in brackets underneath such as:
+```
+{
     "label": "Infection",
     "description": "Sci-Fi and Fantasy books where a main theme is an infection or virus",
     "list": 
@@ -43,7 +44,8 @@ To create an ISBN list with single entries for multiple formats the code must br
 ]
 }
 ]
-}```
+}
+```
 
 Here's a picture that might be clearer.
 
