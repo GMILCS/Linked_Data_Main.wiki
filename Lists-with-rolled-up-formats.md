@@ -49,7 +49,11 @@ To create an ISBN list with single entries for multiple formats the code must br
 
 
 The result will show individual covers with format options in the middle such as:
+
+
 ![ListPreview](https://github.com/GMILCS/Linked_Data_Main/blob/master/ListPreview.png)
+
+
 
 Located Here: http://collections.library.link/services/lister/?domain=http://link.manchesterlibrary.org/&list=https://raw.githubusercontent.com/GMILCS/MCL/master/Oct2019_Infection.json&display=carousel
 
