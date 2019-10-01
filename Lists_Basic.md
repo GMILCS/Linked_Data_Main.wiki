@@ -1,8 +1,8 @@
-# Currently only 13 digit ISBNs can be used
-
 ### Video tutorial https://youtu.be/HOv0qRkNFY0
 
-Example https://github.com/GMILCS/Linked_Data_Main/blob/master/ATL_AllAboutBikes.json
+### Example https://github.com/GMILCS/Linked_Data_Main/blob/master/ATL_AllAboutBikes.json
+
+### Currently only 13 digit ISBNs can be used
 	
 	Gather ISBNs
 	NOTEPAD
