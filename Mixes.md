@@ -3,20 +3,21 @@
 ### Individual IDs for items cannot be used.  Please stick to the below....
 
 Types of resource types to be used in a mix and prevent hiccups with your JSON files.
-		Agent
-		Collection
-		Concept
-		CopyrightEvent
-		Family
-		Form
-		Meeting
-		Organization
-		Person
-		Place
-		ProviderEvent
-		Series
-		Temporal
-		Topic
+
+* 		Agent
+* 		Collection
+* 		Concept
+* 		CopyrightEvent
+* 		Family
+* 		Form
+* 		Meeting
+* 		Organization
+* 		Person
+* 		Place
+* 		ProviderEvent
+* 		Series
+* 		Temporal
+* 		Topic
 ### Steps
 1. Navigate to the particular elements you want to include
 2. Gather IDs
