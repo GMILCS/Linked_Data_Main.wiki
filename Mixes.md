@@ -1,4 +1,6 @@
 ### Video Tutorial https://www.youtube.com/watch?v=YBqaJ9V-vMI
+
+### Example https://github.com/GMILCS/Linked_Data_Main/blob/master/MacGyver_DIY.json
 	
 ### Individual IDs for items cannot be used.  Please stick to the below....
 
