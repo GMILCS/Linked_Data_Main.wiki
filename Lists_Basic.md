@@ -2,7 +2,9 @@
 
 ### Example https://github.com/GMILCS/Linked_Data_Main/blob/master/ATL_AllAboutBikes.json
 
-### Currently only 13 digit ISBNs can be used
+### NOTE: Currently only 13 digit ISBNs can be used
+
+STEPS
 	
 	Gather ISBNs
 	NOTEPAD
