@@ -18,10 +18,10 @@
 	http://link.manchesterlibrary.org/&list=
 
 	Your list's RAW address on Github
-	https://raw.githubusercontent.com/kfrench/JSON_LD/master/Cyberpunk2019.json
+	https://raw.githubusercontent.com/GMILCS/Linked_Data_Main/master/ATL_AllAboutBikes.json
 
 	Merge all three together, in this order, without spaces
-	http://collections.library.link/services/lister/?domain=http://link.manchesterlibrary.org/&list=https://raw.githubusercontent.com/kfrench/JSON_LD/master/Cyberpunk2019.json
+	http://collections.library.link/services/lister/?domain=http://link.manchesterlibrary.org/&list=https://raw.githubusercontent.com/GMILCS/Linked_Data_Main/master/ATL_AllAboutBikes.json
 
 
 	Wait a bit
