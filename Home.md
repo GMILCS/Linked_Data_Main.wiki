@@ -1,4 +1,4 @@
-A - L | M - Z
+A - L | L - Z
 ------------ | -------------
 [Concatenate Excel for Lists](https://github.com/GMILCS/Linked_Data_Main/blob/master/Concatenate_Excel_Template_for_Simple_Linked_Data_Lists.xlsx) | [Lists with Format Rollup](https://github.com/GMILCS/Linked_Data_Main/wiki/Lists_Format_Rollup) 
 [HTTPS Security Errors](https://github.com/GMILCS/Linked_Data_Main/wiki/HTTPS_Security_Errors) | [Mixes](https://github.com/GMILCS/Linked_Data_Main/wiki/Mixes)
