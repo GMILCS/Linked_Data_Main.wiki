@@ -19,7 +19,7 @@ STEPS
 	http://collections.library.link/services/lister/?domain=
 
 	Your library's linked data URL
-	http://link.manchesterlibrary.org/&list=
+	http://link.bedfordnhlibrary.org/&list=
 
 	Your list's RAW address on Github
 	https://raw.githubusercontent.com/GMILCS/Linked_Data_Main/master/ATL_AllAboutBikes.json
