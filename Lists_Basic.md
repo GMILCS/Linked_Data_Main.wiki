@@ -25,7 +25,7 @@ STEPS
 	https://raw.githubusercontent.com/GMILCS/Linked_Data_Main/master/ATL_AllAboutBikes.json
 
 	Merge all three together, in this order, without spaces
-	http://collections.library.link/services/lister/?domain=http://link.manchesterlibrary.org/&list=https://raw.githubusercontent.com/GMILCS/Linked_Data_Main/master/ATL_AllAboutBikes.json
+	http://collections.library.link/services/lister/?domain=http://link.bedfordnhlibrary.org/&list=https://raw.githubusercontent.com/GMILCS/Linked_Data_Main/master/ATL_AllAboutBikes.json
 
 
 	Wait a bit
